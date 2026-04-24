@@ -28,7 +28,7 @@ ORGS = ["jameskermode", "kermodegroup"]
 # Repos to hard-exclude from the site by name (keyed by owner).
 EXCLUDE = {
     "kermodegroup": {"kermodegroup.github.io"},
-    "jameskermode": set(),
+    "jameskermode": {"jameskermode.github.io"},
 }
 
 GRAPHQL = """
