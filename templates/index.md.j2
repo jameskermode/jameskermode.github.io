@@ -8,13 +8,17 @@ hide:
 
 **Professor of Computational Modelling, University of Warwick.**
 I work on atomistic simulation, machine-learning interatomic potentials, and
-scientific software to make both more reliable at scale. This page is an
-auto-updating index of my public code across
+scientific software to make both more reliable at scale. I also run
+[**sciml.warwick.ac.uk**](https://sciml.warwick.ac.uk/), a collection of
+interactive teaching demos for scientific machine learning, predictive
+modelling, and uncertainty quantification. This page is an auto-updating
+index of my public code across
 [github.com/jameskermode](https://github.com/jameskermode) and
 [github.com/kermodegroup](https://github.com/kermodegroup).
 
 <div class="hero-buttons" markdown>
 [:fontawesome-solid-graduation-cap: Warwick academic page](https://warwick.ac.uk/fac/sci/eng/people/james_kermode/){ .md-button .md-button--primary }
+[:fontawesome-solid-chalkboard-user: SciML teaching demos](https://sciml.warwick.ac.uk/){ .md-button }
 [:fontawesome-brands-github: GitHub profile](https://github.com/jameskermode){ .md-button }
 </div>
 
@@ -73,6 +77,9 @@ Live sites served by GitHub Pages from the repos above.
 <div class="demo-card demo-{{ r.category }}" markdown>
 <h3><a href="{{ r.live_url }}">{{ r.name }}</a></h3>
 {% if r.description %}<p class="repo-desc">{{ r.description }}</p>{% endif %}
+{% if r.full_name == "kermodegroup/demos" %}
+<p class="repo-desc"><em>Also hosted at <a href="https://sciml.warwick.ac.uk/">sciml.warwick.ac.uk</a> with extra demos that require a live Python kernel (not WASM).</em></p>
+{% endif %}
 <p class="repo-meta">
   <span class="category-badge cat-{{ r.category }}">{{ r.category }}</span>
   <a class="demo-source" href="{{ r.url }}">source ›</a>
