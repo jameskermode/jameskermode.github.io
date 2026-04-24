@@ -233,7 +233,10 @@ def main() -> int:
             json.dumps(items, indent=2) + "\n"
         )
 
-    pages.sort(key=lambda r: r["updated_at"], reverse=True)
+    category_rank = {"research": 0, "personal": 1, "uncategorised": 2}
+    pages.sort(
+        key=lambda r: (category_rank.get(r["category"], 3), r["name"].lower())
+    )
     (DATA_DIR / "pages.json").write_text(json.dumps(pages, indent=2) + "\n")
 
     for repo in buckets["uncategorised"]:
