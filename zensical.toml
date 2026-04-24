@@ -1,0 +1,47 @@
+[project]
+site_name = "James Kermode"
+site_description = "Personal landing page — research code, personal projects, and hosted demos."
+site_author = "James Kermode"
+site_url = "https://jameskermode.github.io/"
+copyright = "Copyright &copy; 2026 James Kermode"
+
+extra_css = ["assets/custom.css"]
+
+[project.theme]
+language = "en"
+features = [
+    "content.code.copy",
+    "navigation.top",
+    "navigation.tracking",
+    "toc.follow",
+]
+
+[[project.theme.palette]]
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/jameskermode"
+
+[[project.extra.social]]
+icon = "fontawesome/solid/graduation-cap"
+link = "https://warwick.ac.uk/fac/sci/eng/people/james_kermode/"
+
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.def_list]
+[project.markdown_extensions.md_in_html]
+[project.markdown_extensions.tables]
+[project.markdown_extensions.toc]
+permalink = true
+[project.markdown_extensions.pymdownx.betterem]
+[project.markdown_extensions.pymdownx.magiclink]
+[project.markdown_extensions.pymdownx.smartsymbols]
+[project.markdown_extensions.pymdownx.superfences]

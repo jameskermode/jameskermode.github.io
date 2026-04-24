@@ -1,0 +1,76 @@
+.hero-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 0.5rem; }
+.hero-anchors { margin: 0.5rem 0 1.5rem; opacity: 0.8; font-size: 0.9rem; }
+
+.repo-grid, .demo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0 2rem;
+}
+
+.repo-card, .demo-card {
+  border: 1px solid var(--md-default-fg-color--lightest, #e0e0e0);
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+  background: var(--md-default-bg-color);
+}
+
+.repo-card:hover, .demo-card:hover {
+  border-color: var(--md-accent-fg-color, #526cfe);
+  transform: translateY(-1px);
+}
+
+.repo-card h3, .demo-card h3 {
+  margin: 0 0 0.3rem;
+  font-size: 1rem;
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.repo-card h3 a, .demo-card h3 a { text-decoration: none; }
+
+.repo-desc {
+  font-size: 0.875rem;
+  margin: 0 0 0.5rem;
+  opacity: 0.85;
+}
+
+.repo-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0;
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+.stars { font-size: 0.75rem; opacity: 0.6; font-weight: normal; margin-left: 0.3rem; }
+
+.lang-pill {
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--lang-color, #888) 25%, transparent);
+  border: 1px solid color-mix(in srgb, var(--lang-color, #888) 60%, transparent);
+}
+
+.category-badge {
+  padding: 0.05rem 0.45rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.cat-research {
+  background: color-mix(in srgb, #526cfe 22%, transparent);
+  border: 1px solid color-mix(in srgb, #526cfe 55%, transparent);
+}
+
+.cat-personal {
+  background: color-mix(in srgb, #32a852 22%, transparent);
+  border: 1px solid color-mix(in srgb, #32a852 55%, transparent);
+}
+
+.demo-source { margin-left: auto; font-size: 0.75rem; opacity: 0.75; }

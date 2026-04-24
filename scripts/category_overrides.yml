@@ -1,0 +1,45 @@
+# Fallback categorisation for repos without a `research`/`personal` GitHub
+# topic. Precedence is: repo topic → this file → (kermodegroup ⇒ research)
+# → uncategorised (surfaces a CI warning). Prefer setting topics on the
+# repos themselves; this file exists for edge cases and initial bootstrap.
+
+jameskermode:
+  # Scientific code / teaching / MLIPs
+  QSP-UK-2025: research
+  DST-FEM: research
+  aps-length: research
+  moderation-demo: research
+  mograder: research
+  mograder-tauri: research
+  marimo-jax-onnx-demo: research
+  marimo-precompute: research
+  marimo-fragment-slides: research
+  quarto-thebe: research
+  LJ-demo: research
+  f90wrap: research
+  lammps-precon-opt-fix: research
+  AtomEye: research
+  CrackCode.jl: research
+  SciScriptTools.jl: research
+  StatisticalProcesses: research
+
+  # Hobby code
+  forest-fire: personal
+  times-table-drill: personal
+  solar-monitor: personal
+  MonsterGame: personal
+  MarsLander: personal
+  AdventOfCode2024: personal
+  AdventOfCode2025: personal
+  adventofcode2023: personal
+  rocket: personal
+
+kermodegroup:
+  # kermodegroup/* defaults to research already; this section is for
+  # exceptions only.
+  demos: research
+  a-c-cont-data: research
+  ase_uhal: research
+  BayesianSelectionMLIP: research
+  InP-MLIP-Testing-Framework: research
+  InPDislocs: research
